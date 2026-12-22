@@ -10,8 +10,8 @@ Website: **[l1br3-io.github.io/libre-website](https://l1br3-io.github.io/libre-w
 
 | Project | What it is | Status |
 |---|---|---|
-| [DropTerm](https://github.com/l1br3-io/cosmic-ext-dropterm) | A powerful, native, cross-platform Yakuake/Guake-style drop-down terminal, written in Rust on GPUI — autocomplete, plugins, and more. | v0.8.0 · GPL-3.0 |
-| [Airlock](https://github.com/l1br3-io/cosmic-ext-airlock) | Workspace-isolated Alt+Tab for COSMIC | v0.4.4 · GPL-3.0 |
+| [DropTerm](https://github.com/l1br3-io/dropterm) | A powerful, native, cross-platform Yakuake/Guake-style drop-down terminal, written in Rust on GPUI — autocomplete, plugins, and more. | v0.9.0 · GPL-3.0 |
+| [Airlock](https://github.com/l1br3-io/cosmic-ext-airlock) | Workspace-isolated Alt+Tab for COSMIC | v0.4.7 · GPL-3.0 |
 | [Pomotoro](https://github.com/kulapoo/pomotoro) | Desktop Pomodoro timer & focus app with task queues, screen-blocking breaks, and ambient audio | v0.1.8 · MIT |
 | [Flintshot](https://github.com/l1br3-io/flintshot) | Cross-platform screenshot capture and annotation, in pure Rust | v0.1.1 · Apache-2.0 |
 | [TaleTrek](https://github.com/l1br3-io/taletrek) | Turn any ebook into an audiobook — entirely on your device | in development · MIT |
