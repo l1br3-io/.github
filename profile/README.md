@@ -16,8 +16,10 @@ Website: **[l1br3-io.github.io/libre-website](https://l1br3-io.github.io/libre-w
 | [Flintshot](https://github.com/l1br3-io/flintshot) | Cross-platform screenshot capture and annotation, in pure Rust | v0.1.1 · Apache-2.0 |
 | [TaleTrek](https://github.com/l1br3-io/taletrek) | Turn any ebook into an audiobook — entirely on your device | in development · MIT |
 | [Castify](https://github.com/l1br3-io/castify) | Your scattered cloud videos, one self-hosted library | active development · AGPL-3.0 |
-
-In the works: **Itala** (a plugin-first knowledge-management kernel).
+| [Omatik](https://github.com/l1br3-io/omatik) | A light AI agent core that runs anywhere a shell exists: plain-CLI and machine-mode first, one static binary, any OpenAI-compatible model, no telemetry | in development · Apache-2.0 |
+| [LeadBuzz AI](https://github.com/l1br3-io/leadbuzz-ai) | Mobile-first lead CRM for solo sellers in SEA and Europe: leads from ads, web forms, and events in one inbox, replied to from your own WhatsApp | in development · no license yet |
+| [Memory of You](https://github.com/l1br3-io/memory-of-you) | Your personal AI consciousness: ask questions about your own past, answered from your Telegram history | in development · no license yet |
+| [Itala](https://github.com/l1br3-io/itala) | A plugin-first knowledge-management system for notes, links, and ideas: every capability (storage, editing, search, sync, AI, export) is a plugin around a thin kernel | in development · MIT OR Apache-2.0 |
 
 We also carry patched forks of [alacritty](https://github.com/l1br3-io/alacritty)
 and [vte](https://github.com/l1br3-io/vte) as upstream work.
